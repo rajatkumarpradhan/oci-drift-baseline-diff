@@ -1,0 +1,4 @@
+[
+  { "attribute": "display_name", "reason": "renames are tracked in the CMDB, not here" },
+  { "resource": "ocid1\\.instance\\.oc1\\.\\.app3", "reason": "scale-out instances are expected" }
+]
