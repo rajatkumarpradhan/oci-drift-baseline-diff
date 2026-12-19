@@ -1,0 +1,50 @@
+{
+  "name": "current-2026-12-20",
+  "taken_at": "2026-12-20T00:00:00Z",
+  "resources": [
+    {
+      "id": "ocid1.instance.oc1..app1",
+      "type": "compute_instance",
+      "compartment_id": "ocid1.compartment.oc1..prod",
+      "lifecycle_state": "ACTIVE",
+      "attributes": {
+        "shape": "VM.Standard.E4.Flex",
+        "display_name": "app-1-renamed",
+        "freeform_tags": "{\"env\": \"prod\", \"owner\": \"payments\"}",
+        "is_enabled": "true"
+      }
+    },
+    {
+      "id": "ocid1.instance.oc1..app2",
+      "type": "compute_instance",
+      "compartment_id": "ocid1.compartment.oc1..dev",
+      "lifecycle_state": "STOPPED",
+      "attributes": {
+        "shape": "VM.Standard.E5.Flex",
+        "display_name": "app-2",
+        "freeform_tags": "{\"env\": \"prod\"}"
+      }
+    },
+    {
+      "id": "ocid1.rule.oc1..events",
+      "type": "events_rule",
+      "compartment_id": "ocid1.compartment.oc1..prod",
+      "lifecycle_state": "ACTIVE",
+      "attributes": {
+        "is_enabled": "false",
+        "display_name": "object-events"
+      }
+    },
+    {
+      "id": "ocid1.instance.oc1..app3",
+      "type": "compute_instance",
+      "compartment_id": "ocid1.compartment.oc1..prod",
+      "lifecycle_state": "ACTIVE",
+      "attributes": {
+        "shape": "VM.Standard.E4.Flex",
+        "display_name": "app-3",
+        "freeform_tags": "{\"env\": \"prod\"}"
+      }
+    }
+  ]
+}
